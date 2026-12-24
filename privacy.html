@@ -17,6 +17,7 @@
             <li><a href="index.html">HOME</a></li>
             <li><a href="#sec">ABOUT</a></li>
             <li><a href="#" class="active">PRIVACY POLICY</a></li>
+            <li><a href="terms.html">TERMS OF USE</a></li>
             <li><a href="https://play.google.com/store/apps/dev?id=6236128267733362757">DEVELOPER PAGE</a></li>
             <li><a href="app-ads.txt">ADS.TXT</a></li>
         </ul>
@@ -42,10 +43,10 @@
               <a href="#ru"><span class="dark_green">Русская версия ниже ↓</span></a>
             </li>
             <li>
-              Last updated: December 21, 2026. This version describes the Telegram moderation group, the age check before the chat and the cross-game event.
+              Last updated: December 24, 2026. This version adds analytics (AppMetrica, Firebase Analytics), advertising and the advertising ID, the game account and social features (profile, friends, leaderboard, promo codes), anti-fraud records, and the new ways to delete the game and event accounts.
             </li>
             <li>
-              FallonightCorporation built all of these apps as free apps. This SERVICE is provided by FallonightCorporation at no cost and is intended for use as is.
+              FallonightCorporation built all of these apps as free apps. This SERVICE is provided by FallonightCorporation at no cost and is intended for use as is. The details below about the game account, chat, clans, the cross-game event and advertising describe our game СтендЛут (Case Simulator, package com.FallonightCorporation.CaseSimulator).
             </li>
             <li>
               This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
@@ -54,7 +55,8 @@
               If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
             </li>
             <li>
-              The terms used in this Privacy Policy have the same meaning as in our Terms and Conditions, which are available in all applications from FallonightCorporation, unless otherwise specified in this Privacy Policy.
+              The rules for using the Service, including what players may and may not post, are in our Terms of Use:
+              <a href="terms.html"><span class="dark_green">Terms of Use</span></a>
             </li>
             </ul>
           </div>
@@ -62,21 +64,42 @@
             <p><b>INFORMATION COLLECTION AND USE</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information: your player ID and nickname, your game progress, and, if you link an account, the e-mail address and account identifier provided by Google or Apple sign-in. We determine only an approximate, country-level location from your IP address to route requests (see "Where your data is processed"); the game never asks for your precise location. The information that we request will be retained by us and used as described in this privacy policy. Link to privacy policy of third party service providers used by the app:
+              For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. We determine only an approximate, country-level location from your IP address to route requests (see "Where your data is processed"); the game never asks for your precise location. The information that we request will be retained by us and used as described in this privacy policy.
+            </li>
+            <li>
+              <b>Game account.</b> Your player ID and nickname; your profile (icon, titles, rating, status); your game progress and, if you link an account, its copy on our server (cloud save); the inventory you publish in your profile, including item details such as patterns and StatTrak counters; friends, friend requests and your black list; profile views and likes; your case battles; daily game statistics and your position in the leaderboards. Other players can see your nickname, profile, published inventory and leaderboard results.
+            </li>
+            <li>
+              <b>Sign-in.</b> If you link a Google or Apple account, we receive and keep the e-mail address and account identifier provided by Google or Apple sign-in (with Apple it may be a private relay address). Without sign-in you play as a guest; the chat and some social features are not available to guests.
+            </li>
+            <li>
+              <b>Promo codes.</b> If you create promo codes for other players, we keep the code, its rewards, the number of activations and which players activated it. When you activate a code, we record that you did.
+            </li>
+            <li>
+              <b>Devices and installations.</b> To keep your account and progress tied to your device, to prevent cheating, reward abuse and fraud, and to enforce bans, our server keeps identifiers of the devices and game installations you played from and a log of account events (for example sign-ins, linking, bans). What happens to these records when you delete your account is described in "Your account, retention and deletion".
+            </li>
+            <li>
+              Chat and clans, the cross-game event, analytics and advertising are described in their own sections below. Links to the privacy policies of third party service providers used by the app:
             </li>
             </ul>
 <br />
             <a href="https://www.appodeal.com/home/privacy-policy/" target="_blank"
-              ><span class="dark_green">Appodeal</span><br
+              ><span class="dark_green">Appodeal (advertising mediation, see "Advertising")</span><br
             /></a>
             <a href="https://policies.google.com/privacy" target="_blank"
-              ><span class="dark_green">Google Play Services</span><br
+              ><span class="dark_green">Google Play Services and Google Sign-In</span><br
             /></a>
             <a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank"
               ><span class="dark_green">AdMob</span><br
             /></a>
             <a href="https://firebase.google.com/support/privacy" target="_blank"
-              ><span class="dark_green">Firebase (Crashlytics, Cloud Messaging)</span><br
+              ><span class="dark_green">Firebase (Analytics, Crashlytics, Cloud Messaging)</span><br
+            /></a>
+            <a href="https://yandex.com/legal/confidential/" target="_blank"
+              ><span class="dark_green">AppMetrica (Yandex)</span><br
+            /></a>
+            <a href="https://yandex.com/legal/confidential/" target="_blank"
+              ><span class="dark_green">Yandex Mobile Ads</span><br
             /></a>
             <a href="https://www.apple.com/legal/privacy/" target="_blank"
               ><span class="dark_green">Sign in with Apple</span><br
@@ -85,11 +108,50 @@
               ><span class="dark_green">Telegram (moderation only, see "Chat and clans")</span><br
             /></a>
           </div>
+          <div class="Analytics" id="analytics" style="background-color:rgba(0, 0, 0, 0.05);">
+            <p><b>ANALYTICS AND CRASH REPORTS</b></p>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              <b>AppMetrica (Yandex).</b> The app uses AppMetrica, an analytics service of Yandex. It receives information about app sessions and actions in the game (for example, screens opened, cases opened, ads watched), the device model, operating system and language, the app version, crash reports, and device and app identifiers, which may include the advertising identifier where the device provides it. Location tracking in AppMetrica is turned off in our app; the service may determine an approximate location from the IP address.
+            </li>
+            <li>
+              <b>Firebase (Google).</b> Firebase Analytics receives app usage events with an app instance identifier and device information. Firebase Crashlytics receives crash reports: the state of the app and device at the moment of the error, the operating system version and an installation identifier. Firebase Cloud Messaging is used to deliver notifications.
+            </li>
+            <li>
+              <b>Our own statistics.</b> Our server receives ad and session statistics from the app: the type of ad, the advertising network, the reported ad revenue, which game action led to the ad, session length and time spent in the chat and clans. They are counted per device and per day together with your player ID, and are used to choose how often ads are shown (we compare groups of players) and to count clan points for watched ads. <!-- TODO владелец/агент: срок хранения ads_device_days в коде не найден — дописать срок -->
+            </li>
+            <li>
+              <b>Why.</b> To understand how the game is used, to find and fix errors and crashes, and to balance the game and the frequency of ads. We do not sell this data. Analytics and crash reports keep working on devices where the age screen answer was "under 14"; they are not used for advertising there (see "Children's privacy").
+            </li>
+            </ul>
+          </div>
+          <div class="Ads" id="ads" style="background-color:rgba(0, 0, 0, 0.05);">
+            <p><b>ADVERTISING</b></p>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              The game shows ads: full-screen ads and rewarded ads that you choose to watch for an in-game reward. Ads are delivered through Appodeal, which selects an ad from its partner networks. The networks included in the app are: Google AdMob and Google Ad Manager, Yandex Mobile Ads, myTarget, AppLovin (MAX), Meta Audience Network, Unity Ads, ironSource (LevelPlay), Mintegral, Bigo Ads, Moloco, Liftoff (Vungle), InMobi, Chartboost, Pangle (ByteDance), Amazon, BidMachine, Bidon, Digital Turbine (DT Exchange), Ogury, PubMatic, Smaato, Verve, MobileFuse, Start.io and TaurusX. The Appodeal SDK also includes measurement and diagnostic services: Adjust and AppsFlyer (ad attribution), Firebase and Meta (analytics) and Sentry (error reports). The current list of Appodeal partners and their policies:
+            </li>
+            </ul>
+            <a href="https://www.appodeal.com/home/privacy-policy/" target="_blank"
+              ><span class="dark_green">Appodeal Privacy Policy and partners</span><br
+            /></a>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              <b>What they receive.</b> The advertising identifier of your device (Google Advertising ID on Android, IDFA on iOS if you allow tracking), the IP address, the device model, operating system and language, network type, the app version and how you interact with ads (shown, tapped, watched to the end).
+            </li>
+            <li>
+              <b>Why.</b> To show ads, to limit how often the same ad is shown, to measure ads and their revenue, to prevent ad fraud and, unless the device is in child mode or you have opted out, to show ads based on your interests (personalised ads).
+            </li>
+            <li>
+              <b>Your choices.</b> On Android you can delete or reset your advertising ID, or opt out of ads personalisation, in the device settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on the device). On iOS the app asks for permission to track before ads start; if you do not allow it, the IDFA is not shared. Rewarded ads are always optional.
+            </li>
+            </ul>
+          </div>
           <div class="LogData" style="background-color:rgba(0, 0, 0, 0.05);">
             <p><b>LOG DATA</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+              We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products such as Firebase Crashlytics and AppMetrica) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
             </li>
             </ul>
           </div>
@@ -97,7 +159,7 @@
             <p><b>WHERE YOUR DATA IS PROCESSED</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              Our game servers keep and process game data (player ID, nickname, progress, inventory, statistics and Google or Apple sign-in data) in the Russian Federation. If you play from outside Russia and Belarus, the game connects to these servers through our relay server in the Republic of Kazakhstan, hosted by Hoster.KZ. The relay only passes encrypted (HTTPS) requests on; it keeps neither game data nor request logs. To pick the route, our server looks up the country of the device's IP address while handling the request (a country-level, approximate location). This result is used only to choose the route and is not saved. The game never asks for access to your precise location. The cross-game event (see below) uses a separate server of ours in Kazakhstan. Copies of chat messages and reports for moderation are kept in Telegram (see "Chat and clans").
+              Our game servers keep and process game data (player ID, nickname, progress, inventory, statistics and Google or Apple sign-in data) in the Russian Federation. If you play from outside Russia and Belarus, the game connects to these servers through our relay server in the Republic of Kazakhstan, hosted by Hoster.KZ. The relay only passes encrypted (HTTPS) requests on; it keeps neither game data nor request logs. To pick the route, our server looks up the country of the device's IP address while handling the request (a country-level, approximate location). This result is used only to choose the route and is not saved. The game never asks for access to your precise location. The cross-game event (see below) uses a separate server of ours in Kazakhstan. Copies of chat messages and reports for moderation are kept in Telegram (see "Chat and clans"). Analytics, crash reporting and advertising services process data on their own servers, which may be located outside your country.
             </li>
             </ul>
           </div>
@@ -105,7 +167,7 @@
             <p><b>CHAT AND CLANS</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              Case Simulator may include clans and a text chat: a chat inside your clan and a public chat room for each supported language (Russian and English). Using them is optional. The chat is available only to players who signed in with a Google or Apple account and whose age, entered on the age screen before the first chat visit, is 14 or older (see "Children's privacy"). Guest accounts cannot use the chat. Before the first message you need to accept the Chat Rules:
+              Case Simulator may include clans and a text chat: a chat inside your clan and a public chat room for each supported language (Russian and English). Using them is optional. The chat is available only to players who signed in with a Google or Apple account and whose age, entered on the age screen before the first chat visit, is 14 or older (see "Children's privacy"). Guest accounts cannot use the chat. Before the first message, and before creating a clan or giving a member a title, you need to accept the Chat Rules:
             </li>
             </ul>
             <a href="https://fallonightcorporation.ru/chat-rules" target="_blank"
@@ -117,6 +179,9 @@
             </li>
             <li>
               <b>Clans.</b> For each clan we keep its name, tag, emblem, chosen description, join mode, minimum level and language; the members, their roles, the date they joined and the title (signature) that the clan management gave them; join requests and invitations (they expire after 7 days); weekly clan progress and each member's contribution (the best weekly result is kept for one year); a log of clan changes (roles, titles, settings, who made them); and records of in-game gold spent on creating, renaming or expanding a clan. Other players can see the clan name, tag and emblem, the member list with nicknames, roles, titles, join dates and online status. Weekly contribution statistics are visible only to members of the same clan. If you blocked a player, they do not see your online status.
+            </li>
+            <li>
+              <b>Names.</b> Nicknames, clan names and tags and member titles are visible to other players. They pass an automatic filter on our server, and other players can report them.
             </li>
             <li>
               <b>How we use it.</b> To deliver messages and run clans; to keep the chat safe (filtering, spam and flood limits, reports, moderation, including the Telegram moderation group described below); to check the age requirement and that the Chat Rules were accepted; to handle appeals; and to meet the requirements of applicable law. We do not use chat messages or clan data for advertising and we do not sell them.
@@ -142,15 +207,7 @@
               <b>How long we keep it.</b> In the game you see only recent history: the last 100 messages of the past 24 hours in the public chat and the last 7 days in the clan chat. On our server the text of messages, including messages not delivered by the filter and messages you deleted, is kept for 6 months and then deleted automatically (the deletion runs in weekly batches, so up to 7 more days). Reports, warnings, mutes and chat bans, the clan change log and the journal of moderators' own actions (which moderator did what and when) are kept for 1 year; a sanction that is still active is kept at least until it ends. Clan details are kept while the clan exists and for 1 more year after it is closed. Records of in-game gold paid for creating or upgrading a clan are kept while the paying player's account exists, so we can look into disputed charges. Message metadata (time, channel, sender, IP address and port, app version, platform, final status), records of chat sign-ins and of clan events (creating, joining or leaving a clan, nickname changes) and the log of moderator decisions (without message text) are kept for 3 years. We keep these records for safety, to handle reports and appeals and to meet the requirements of applicable law, and we disclose them only upon a lawful request of an authorised state body.
             </li>
             <li>
-              <b>Your choices.</b> You can turn the public chat or the clan chat off in the chat settings, block players and delete your own messages. A deleted message disappears for other players at once but stays in the server archive for the period above. When you leave a clan, your membership and title are removed; the contribution you already made stays in the clan's progress. You can delete your account here:
-            </li>
-            </ul>
-            <a href="https://fallonightcorporation.ru/delete-account" target="_blank"
-              ><span class="dark_green">Delete account</span><br
-            /></a>
-            <ul style="margin:0;padding:0;list-style:none;">
-            <li>
-              Deleting the account ends all chat sessions, deletes your chat settings (including your age group), your read marks and your block list (and removes you from other players' block lists), and removes you from your clan together with your title and pending requests (if you led it, leadership passes to another member). From that moment your messages are no longer linked to your nickname: other players see them as sent by "Deleted player". Mirrored chat messages in the Telegram moderation group contain no nickname or player ID. The stored text is still deleted on the usual 6-month schedule, reports and sanctions stay until their period ends, and the other records above are deleted when their periods end.
+              <b>Your choices.</b> You can turn the public chat or the clan chat off in the chat settings, block players and delete your own messages. A deleted message disappears for other players at once but stays in the server archive for the period above. When you leave a clan, your membership and title are removed; the contribution you already made stays in the clan's progress. Deleting the account (see "Your account, retention and deletion") ends all chat sessions, deletes your chat settings (including your age group), your read marks and your block list (and removes you from other players' block lists), and removes you from your clan together with your title and pending requests (if you led it, leadership passes to another member). From that moment your messages are no longer linked to your nickname: other players see them as sent by "Deleted player". Mirrored chat messages in the Telegram moderation group contain no nickname or player ID. The stored text is still deleted on the usual 6-month schedule, reports and sanctions stay until their period ends, and the other records above are deleted when their periods end.
             </li>
             <li>
               <b>Where it is stored.</b> Chat and clan data are stored on our own server in the Russian Federation (see "Where your data is processed" above). The relay in Kazakhstan does not store messages. Copies of messages and reports are also kept in our Telegram moderation group. All chat traffic is encrypted in transit.
@@ -190,7 +247,31 @@
               <b>How long.</b> Claimed and expired tasks are cleaned up after 7 days, measured from the claim or expiry, the task completion log after 90 days, the sign-in log after 30 days, linking codes 24 hours after they expire, and records of invitation shows, taps, store openings and first sign-ins after 90 days. The record of which invitation text you were given (so that the text does not change every time) is kept until the event account is deleted; for guests it is tied to the installation identifier and is cleaned up once the assignment is over 90 days old and there has been no recorded invitation activity for that installation in the past 90 days. The event account, its coins, purchases and links to games are kept while the account exists. Since December 21, 2026, the event web server’s nginx access log has stored only the IP address prefix: /24 for IPv4 and /48 for IPv6. The nginx error log contains the full IP address until the log is rotated after 14 days. The event application’s Node.js logs are retained for up to 30 days. IP addresses are masked in warnings about promotions and bans.
             </li>
             <li>
-              <b>Deleting.</b> The event account is separate from your game account: deleting the game account in Settings does not delete it. To delete your event account in the game, sign in to the event, open the event window → <b>RULES</b> → <b>DELETE EVENT ACCOUNT</b> and confirm. You can also write to <a href="mailto:fallonight.feedback@gmail.com"><span class="lime">fallonight.feedback@gmail.com</span></a> from the e-mail address of the Google or Apple account you used for the event, or name that address in the message. We respond within 30 days. We delete the e-mail address and the Apple account identifier, the links to games (installation and game save identifiers), your tasks and the task completion log, the sign-in log, linking codes and link requests, invitation records linked to the event account and the consent record. We retain coin and event shop purchase history and records of transitions between games under an internal account identifier, with the deleted account’s e-mail address and game links removed. To withdraw consent recorded on the server, delete the event account. All event traffic is encrypted in transit (HTTPS).
+              <b>Deleting.</b> The event account is separate from your game account: deleting the game account does not delete it. To delete your event account in the game, open <b>Settings</b> → <b>Event account</b> → <b>Delete</b> and confirm (from version 1.23.13; in older versions: sign in to the event, open the event window → <b>RULES</b> → <b>DELETE EVENT ACCOUNT</b>). Without the game, use the event account deletion page:
+              <a href="https://casesim-universe.com/delete-account" target="_blank"><span class="dark_green">casesim-universe.com/delete-account</span></a>.
+              You can also write to <a href="mailto:fallonight.feedback@gmail.com"><span class="lime">fallonight.feedback@gmail.com</span></a> from the e-mail address of the Google or Apple account you used for the event, or name that address in the message. We respond within 30 days. We delete the e-mail address and the Apple account identifier, the links to games (installation and game save identifiers), your tasks and the task completion log, the sign-in log, linking codes and link requests, invitation records linked to the event account and the consent record. We retain coin and event shop purchase history and records of transitions between games under an internal account identifier, with the deleted account’s e-mail address and game links removed. To withdraw consent recorded on the server, delete the event account. All event traffic is encrypted in transit (HTTPS).
+            </li>
+            </ul>
+          </div>
+          <div class="Deletion" id="deletion" style="background-color:rgba(0, 0, 0, 0.05);">
+            <p><b>YOUR ACCOUNT, RETENTION AND DELETION</b></p>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              <b>How long we keep game data.</b> Your game account, cloud save, profile, friends and statistics are kept while the account exists. Chat, clan and event data are kept for the periods given in their sections above.
+            </li>
+            <li>
+              <b>Deleting your game account.</b> You can delete your game account in the game Settings; deletion is immediate and cannot be undone. If the game is no longer installed, write to us from the deletion page. The exact steps, what is deleted and what is kept are described here:
+            </li>
+            </ul>
+            <a href="https://fallonightcorporation.ru/delete-account" target="_blank"
+              ><span class="dark_green">Delete account</span><br
+            /></a>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              Deletion removes your profile, the Google or Apple account link and its e-mail address, the cloud save, the published inventory, friends and the black list, profile views and likes, case battle history, daily statistics and leaderboard positions, and the list of your devices and installations with the account event log. <b>What we keep and why:</b> records of bans for breaking the rules and the links between a banned device, e-mail address and game installation (otherwise deleting an account would be a way around a ban; kept without a time limit); if a device of the account is banned at the moment of deletion, one-way hashes of the account's device and installation identifiers (kept while any device of the account stays banned); records shared with another player's account; a one-way hash of the deleted player ID with the deletion date, so that our systems do not restore the account; and promo codes you gave to other players with records of their activation. These records are used only for security and fraud prevention, not for advertising or analytics.
+            </li>
+            <li>
+              <b>Analytics and advertising data</b> held by third-party services (AppMetrica, Firebase, Appodeal and its partners) is kept and deleted under their own policies (links above). You can reset your advertising ID in the device settings.
             </li>
             </ul>
           </div>
@@ -201,7 +282,7 @@
               Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
             </li>
             <li>
-              This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+              This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. Our website may use Yandex Metrica web analytics, which uses cookies. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
             </li>
             </ul>
           </div>
@@ -216,7 +297,7 @@
               or To assist us in analyzing how our Service is used.<br />
             </li>
             <li>
-              We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+              We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose. Advertising networks and the partner game of the cross-game event also process the data they receive under their own privacy policies, as described in "Advertising" and "Cross-game event".
             </li>
             </ul>
           </div>
@@ -224,7 +305,7 @@
             <p><b>SECURITY</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+              We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. Data between the app and our servers is encrypted in transit (HTTPS). But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
             </li>
             </ul>
           </div>
@@ -249,7 +330,7 @@
               <b>Age check for the chat.</b> Before the chat opens for the first time, the game asks for your year of birth without telling you which answer opens the chat. Only the result is sent to our server — "14 or older" or "under 14"; the year itself is not sent or stored. If the answer is under 14, the chat and other features where players write to each other stay closed on this device until 1 January of the next year; the rest of the game stays available. If we learn that a user under 14 has used the chat, we close their access to it.
             </li>
             <li>
-              <b>Advertising.</b> If the answer on the age screen is under 14, from the next launch of the game we tell our advertising partner (Appodeal) to treat the app on this device as directed to a child. This setting stays on until a later answer on the age screen is 14 or older.
+              <b>Advertising.</b> If the answer on the age screen is under 14, from the next launch of the game we tell our advertising partner (Appodeal) to treat the app on this device as directed to a child. This setting stays on until a later answer on the age screen is 14 or older. Analytics and crash reports (AppMetrica, Firebase) are not switched off by this setting.
             </li>
             </ul>
           </div>
@@ -278,10 +359,10 @@
               <a href="#en"><span class="dark_green">English version above ↑</span></a>
             </li>
             <li>
-              Редакция: 21 декабря 2026 г. В этой редакции описаны модераторская группа в Telegram, проверка возраста перед чатом и общий ивент с другими играми.
+              Редакция: 24 декабря 2026 г. В этой редакции добавлены аналитика (AppMetrica, Firebase Analytics), реклама и рекламный идентификатор, игровой аккаунт и социальные функции (профиль, друзья, таблица лидеров, промокоды), записи для защиты от мошенничества и новые способы удалить игровой аккаунт и аккаунт ивента.
             </li>
             <li>
-              FallonightCorporation выпускает свои приложения бесплатно. Сервис предоставляется FallonightCorporation без оплаты и «как есть».
+              FallonightCorporation выпускает свои приложения бесплатно. Сервис предоставляется FallonightCorporation без оплаты и «как есть». Подробности ниже об игровом аккаунте, чате, кланах, общем ивенте и рекламе относятся к нашей игре СтендЛут (Case Simulator, пакет com.FallonightCorporation.CaseSimulator).
             </li>
             <li>
               На этой странице описано, как мы собираем, используем и раскрываем персональные данные тех, кто пользуется нашим Сервисом.
@@ -290,7 +371,8 @@
               Пользуясь Сервисом, вы соглашаетесь со сбором и использованием информации по этой политике. Собранные персональные данные нужны, чтобы Сервис работал и становился лучше. Мы не используем и не передаём ваши данные никому, кроме случаев, описанных в этой политике.
             </li>
             <li>
-              Термины в этой политике значат то же, что в наших Условиях использования, доступных во всех приложениях FallonightCorporation, если здесь не сказано иное.
+              Правила пользования Сервисом, в том числе что игрокам можно и нельзя публиковать, — в наших Условиях использования:
+              <a href="terms.html"><span class="dark_green">Условия использования</span></a>
             </li>
             </ul>
           </div>
@@ -298,21 +380,42 @@
             <p><b>КАКИЕ ДАННЫЕ МЫ СОБИРАЕМ И ЗАЧЕМ</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              Чтобы Сервис работал, нам нужны: ваш игровой ID и ник, игровой прогресс и, если вы привязали аккаунт, адрес электронной почты и идентификатор аккаунта, которые передаёт вход через Google или Apple. По IP-адресу мы определяем только страну — чтобы выбрать маршрут до сервера (см. «Где обрабатываются данные»); точное местоположение игра не запрашивает никогда. Данные хранятся у нас и используются так, как описано в этой политике. Сторонние сервисы в приложении (ссылки на их политики):
+              Чтобы Сервис работал, нам нужны некоторые персональные данные. По IP-адресу мы определяем только страну — чтобы выбрать маршрут до сервера (см. «Где обрабатываются данные»); точное местоположение игра не запрашивает никогда. Данные хранятся у нас и используются так, как описано в этой политике.
+            </li>
+            <li>
+              <b>Игровой аккаунт.</b> Ваш игровой ID и ник; профиль (иконка, титулы, рейтинг, статус); игровой прогресс и, если вы привязали аккаунт, его копия на нашем сервере (облачное сохранение); инвентарь, который вы публикуете в профиле, вместе со свойствами предметов, например паттерном и счётчиком StatTrak; друзья, заявки в друзья и ваш чёрный список; просмотры профиля и лайки; ваши кейс-баттлы; ежедневная игровая статистика и место в таблицах лидеров. Другие игроки видят ваш ник, профиль, опубликованный инвентарь и результаты в таблицах лидеров.
+            </li>
+            <li>
+              <b>Вход.</b> Если вы привязываете аккаунт Google или Apple, мы получаем и храним адрес электронной почты и идентификатор аккаунта, которые передаёт вход через Google или Apple (у Apple это может быть адрес-посредник). Без входа вы играете как гость; чат и часть социальных функций гостям недоступны.
+            </li>
+            <li>
+              <b>Промокоды.</b> Если вы создаёте промокоды для других игроков, мы храним код, его награды, число активаций и то, какие игроки его активировали. Когда вы активируете код, мы записываем это.
+            </li>
+            <li>
+              <b>Устройства и установки.</b> Чтобы аккаунт и прогресс были привязаны к вашему устройству, чтобы бороться с читерством, злоупотреблением наградами и мошенничеством и чтобы работали блокировки, наш сервер хранит идентификаторы устройств и установок игры, с которых вы играли, и журнал событий аккаунта (например, входы, привязки, блокировки). Что происходит с этими записями при удалении аккаунта — в разделе «Ваш аккаунт, сроки хранения и удаление».
+            </li>
+            <li>
+              Чат и кланы, общий ивент, аналитика и реклама описаны в отдельных разделах ниже. Сторонние сервисы в приложении (ссылки на их политики):
             </li>
             </ul>
 <br />
             <a href="https://www.appodeal.com/home/privacy-policy/" target="_blank"
-              ><span class="dark_green">Appodeal</span><br
+              ><span class="dark_green">Appodeal (показ рекламы, см. «Реклама»)</span><br
             /></a>
             <a href="https://policies.google.com/privacy" target="_blank"
-              ><span class="dark_green">Google Play Services</span><br
+              ><span class="dark_green">Сервисы Google Play и вход через Google</span><br
             /></a>
-            <a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank"
+            <a href="https://support.google.com/admob/answer/6128543?hl=ru" target="_blank"
               ><span class="dark_green">AdMob</span><br
             /></a>
             <a href="https://firebase.google.com/support/privacy" target="_blank"
-              ><span class="dark_green">Firebase (Crashlytics, Cloud Messaging)</span><br
+              ><span class="dark_green">Firebase (Analytics, Crashlytics, Cloud Messaging)</span><br
+            /></a>
+            <a href="https://yandex.ru/legal/confidential/" target="_blank"
+              ><span class="dark_green">AppMetrica (Яндекс)</span><br
+            /></a>
+            <a href="https://yandex.ru/legal/confidential/" target="_blank"
+              ><span class="dark_green">Рекламная сеть Яндекса (Yandex Mobile Ads)</span><br
             /></a>
             <a href="https://www.apple.com/legal/privacy/" target="_blank"
               ><span class="dark_green">Вход через Apple</span><br
@@ -321,11 +424,50 @@
               ><span class="dark_green">Telegram (только для модерации, см. «Чат и кланы»)</span><br
             /></a>
           </div>
+          <div class="Analytics" style="background-color:rgba(0, 0, 0, 0.05);">
+            <p><b>АНАЛИТИКА И ОТЧЁТЫ О СБОЯХ</b></p>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              <b>AppMetrica (Яндекс).</b> В приложении работает сервис аналитики AppMetrica компании Яндекс. Он получает сведения о сессиях и действиях в игре (например, какие экраны открыты, сколько кейсов открыто, какая реклама просмотрена), модель устройства, операционную систему и язык, версию приложения, отчёты о сбоях, а также идентификаторы устройства и приложения — среди них может быть рекламный идентификатор, если устройство его предоставляет. Отслеживание местоположения в AppMetrica у нас выключено; сервис может определять приблизительное местоположение по IP-адресу.
+            </li>
+            <li>
+              <b>Firebase (Google).</b> Firebase Analytics получает события использования приложения с идентификатором экземпляра приложения и сведениями об устройстве. Firebase Crashlytics получает отчёты о сбоях: состояние приложения и устройства в момент ошибки, версию операционной системы и идентификатор установки. Firebase Cloud Messaging нужен для доставки уведомлений.
+            </li>
+            <li>
+              <b>Наша статистика.</b> Наш сервер получает от приложения статистику рекламы и сессий: тип рекламы, рекламную сеть, выручку от показа (как её сообщает реклама), какое действие в игре привело к показу, длительность сессии и время в чате и кланах. Она считается по устройству и по дням вместе с игровым ID и нужна, чтобы выбирать частоту показа рекламы (мы сравниваем группы игроков) и начислять клановые очки за просмотренную рекламу. <!-- TODO владелец/агент: срок хранения ads_device_days в коде не найден — дописать срок -->
+            </li>
+            <li>
+              <b>Зачем.</b> Чтобы понимать, как пользуются игрой, находить и исправлять ошибки и сбои, настраивать баланс игры и частоту рекламы. Эти данные мы не продаём. Аналитика и отчёты о сбоях продолжают работать на устройствах, где на экране возраста дан ответ «младше 14»; для рекламы там они не используются (см. «Дети»).
+            </li>
+            </ul>
+          </div>
+          <div class="Ads" style="background-color:rgba(0, 0, 0, 0.05);">
+            <p><b>РЕКЛАМА</b></p>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              В игре показывается реклама: полноэкранная и реклама с наградой, которую вы смотрите по желанию ради игровой награды. Рекламу показывает Appodeal — он выбирает объявление среди своих рекламных сетей-партнёров. В приложение подключены сети: Google AdMob и Google Ad Manager, Рекламная сеть Яндекса (Yandex Mobile Ads), myTarget, AppLovin (MAX), Meta Audience Network, Unity Ads, ironSource (LevelPlay), Mintegral, Bigo Ads, Moloco, Liftoff (Vungle), InMobi, Chartboost, Pangle (ByteDance), Amazon, BidMachine, Bidon, Digital Turbine (DT Exchange), Ogury, PubMatic, Smaato, Verve, MobileFuse, Start.io и TaurusX. В SDK Appodeal также входят сервисы измерения и диагностики: Adjust и AppsFlyer (атрибуция рекламы), Firebase и Meta (аналитика), Sentry (отчёты об ошибках). Актуальный список партнёров Appodeal и их политики:
+            </li>
+            </ul>
+            <a href="https://www.appodeal.com/home/privacy-policy/" target="_blank"
+              ><span class="dark_green">Политика конфиденциальности и партнёры Appodeal</span><br
+            /></a>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              <b>Что они получают.</b> Рекламный идентификатор устройства (рекламный идентификатор Google на Android; IDFA на iOS, если вы разрешили отслеживание), IP-адрес, модель устройства, операционную систему и язык, тип сети, версию приложения и ваше взаимодействие с рекламой (показ, нажатие, досмотр).
+            </li>
+            <li>
+              <b>Зачем.</b> Чтобы показывать рекламу, ограничивать повтор одного и того же объявления, измерять показы и выручку, защищаться от рекламного мошенничества и — если устройство не в детском режиме и вы не отказались — показывать рекламу по интересам (персонализированную).
+            </li>
+            <li>
+              <b>Ваш выбор.</b> На Android рекламный идентификатор можно удалить или сбросить, а от персонализации рекламы — отказаться в настройках устройства (Настройки → Google → Реклама или Настройки → Конфиденциальность → Реклама — зависит от устройства). На iOS игра до начала показа рекламы спрашивает разрешение на отслеживание; если не разрешить, IDFA не передаётся. Реклама с наградой — всегда по желанию.
+            </li>
+            </ul>
+          </div>
           <div class="LogData" style="background-color:rgba(0, 0, 0, 0.05);">
             <p><b>ЖУРНАЛЫ ОШИБОК</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              Если в приложении происходит ошибка, мы (через сторонние сервисы) получаем с устройства журнал: IP-адрес устройства, модель, версию операционной системы, настройки приложения, дату и время использования и другую статистику.
+              Если в приложении происходит ошибка, мы (через сторонние сервисы — Firebase Crashlytics и AppMetrica) получаем с устройства журнал: IP-адрес устройства, модель, версию операционной системы, настройки приложения, дату и время использования и другую статистику.
             </li>
             </ul>
           </div>
@@ -333,7 +475,7 @@
             <p><b>ГДЕ ОБРАБАТЫВАЮТСЯ ДАННЫЕ</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              Игровые данные (ID игрока, ник, прогресс, инвентарь, статистика, данные входа через Google или Apple) хранятся и обрабатываются на нашем сервере в Российской Федерации. Если вы играете не из России и не из Беларуси, игра подключается к этому серверу через наш промежуточный сервер в Республике Казахстан (хостинг Hoster.KZ). Промежуточный сервер только пересылает зашифрованные (HTTPS) запросы и не хранит ни игровые данные, ни журналы запросов. Чтобы выбрать маршрут, сервер в момент запроса определяет страну по IP-адресу устройства (приблизительное местоположение на уровне страны). Результат используется только для выбора маршрута и не сохраняется. Доступ к точному местоположению игра не запрашивает. Общий ивент с другими играми (см. ниже) работает на отдельном нашем сервере в Казахстане. Копии сообщений чата и жалоб для модерации хранятся в Telegram (см. «Чат и кланы»).
+              Игровые данные (ID игрока, ник, прогресс, инвентарь, статистика, данные входа через Google или Apple) хранятся и обрабатываются на нашем сервере в Российской Федерации. Если вы играете не из России и не из Беларуси, игра подключается к этому серверу через наш промежуточный сервер в Республике Казахстан (хостинг Hoster.KZ). Промежуточный сервер только пересылает зашифрованные (HTTPS) запросы и не хранит ни игровые данные, ни журналы запросов. Чтобы выбрать маршрут, сервер в момент запроса определяет страну по IP-адресу устройства (приблизительное местоположение на уровне страны). Результат используется только для выбора маршрута и не сохраняется. Доступ к точному местоположению игра не запрашивает. Общий ивент с другими играми (см. ниже) работает на отдельном нашем сервере в Казахстане. Копии сообщений чата и жалоб для модерации хранятся в Telegram (см. «Чат и кланы»). Сервисы аналитики, отчётов о сбоях и рекламы обрабатывают данные на своих серверах, которые могут находиться за пределами вашей страны.
             </li>
             </ul>
           </div>
@@ -341,7 +483,7 @@
             <p><b>ЧАТ И КЛАНЫ</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              В Case Simulator могут быть кланы и текстовый чат: чат внутри клана и общий чат для каждого поддерживаемого языка (русский и английский). Пользоваться ими необязательно. Чат доступен только игрокам, которые вошли через Google или Apple и указали на экране возраста перед первым входом в чат возраст 14 лет или старше (см. «Дети»). С гостевого аккаунта чат недоступен. Перед первым сообщением нужно принять Правила чата:
+              В Case Simulator могут быть кланы и текстовый чат: чат внутри клана и общий чат для каждого поддерживаемого языка (русский и английский). Пользоваться ими необязательно. Чат доступен только игрокам, которые вошли через Google или Apple и указали на экране возраста перед первым входом в чат возраст 14 лет или старше (см. «Дети»). С гостевого аккаунта чат недоступен. Перед первым сообщением, а также перед созданием клана или выдачей подписи участнику нужно принять Правила чата:
             </li>
             </ul>
             <a href="https://fallonightcorporation.ru/chat-rules?lang=ru" target="_blank"
@@ -353,6 +495,9 @@
             </li>
             <li>
               <b>Кланы.</b> Для каждого клана мы храним название, тег, эмблему, выбранное описание, режим вступления, минимальный уровень и язык; участников, их роли, дату вступления и подпись, которую дало руководство клана; заявки и приглашения (истекают через 7 дней); недельный прогресс клана и вклад каждого участника (лучший недельный результат хранится год); журнал изменений клана (роли, подписи, настройки, кто их менял); записи о внутриигровом золоте, потраченном на создание, переименование или расширение клана. Другие игроки видят название, тег и эмблему клана, список участников с никами, ролями, подписями, датой вступления и статусом «в сети». Статистику недельного вклада видят только участники того же клана. Игрок, которого вы заблокировали, не видит ваш статус «в сети».
+            </li>
+            <li>
+              <b>Имена.</b> Ники, названия и теги кланов и подписи участников видны другим игрокам. Они проходят автоматический фильтр на нашем сервере, и на них можно пожаловаться.
             </li>
             <li>
               <b>Зачем.</b> Чтобы доставлять сообщения и работать кланам; чтобы чат был безопасным (фильтр, лимиты спама и флуда, жалобы, модерация, в том числе через модераторскую группу в Telegram, описанную ниже); чтобы проверять возраст и принятие Правил; чтобы разбирать апелляции; чтобы выполнять требования закона. Сообщения и данные кланов мы не используем для рекламы и не продаём.
@@ -378,15 +523,7 @@
               <b>Сколько храним.</b> В игре видна только свежая история: последние 100 сообщений за сутки в общем чате и последние 7 дней в клановом. На сервере текст сообщений, включая не пропущенные фильтром и удалённые вами, хранится 6 месяцев и затем удаляется автоматически (удаление идёт раз в неделю, поэтому ещё до 7 дней). Жалобы, предупреждения, муты, баны чата, журнал изменений клана и журнал действий модераторов (кто из модераторов что и когда сделал) хранятся 1 год; действующее наказание — как минимум до его окончания. Данные клана хранятся, пока клан существует, и ещё 1 год после его закрытия. Записи о золоте, заплаченном за создание или улучшение клана, хранятся, пока существует аккаунт плательщика, — чтобы разбирать спорные списания. Метаданные сообщений (время, канал, отправитель, IP-адрес и порт, версия приложения, платформа, итоговый статус), записи о входах в чат и о событиях кланов (создание, вступление, выход, смена ника) и журнал решений модераторов (без текста сообщений) хранятся 3 года. Мы храним эти записи ради безопасности, для разбора жалоб и апелляций и по требованиям закона и раскрываем только по законному запросу уполномоченного государственного органа.
             </li>
             <li>
-              <b>Ваш выбор.</b> В настройках чата можно выключить общий или клановый чат, заблокировать игроков и удалить свои сообщения. Удалённое сообщение сразу пропадает у других игроков, но остаётся в архиве сервера на срок выше. Когда вы выходите из клана, ваше членство и подпись удаляются; уже внесённый вклад остаётся в прогрессе клана. Удалить аккаунт можно здесь:
-            </li>
-            </ul>
-            <a href="https://fallonightcorporation.ru/delete-account?lang=ru" target="_blank"
-              ><span class="dark_green">Удаление аккаунта</span><br
-            /></a>
-            <ul style="margin:0;padding:0;list-style:none;">
-            <li>
-              Удаление аккаунта завершает все сессии чата, удаляет настройки чата (в том числе возрастную группу), отметки о прочитанном и ваш список блокировок (и убирает вас из чужих списков), выводит вас из клана вместе с подписью и заявками (если вы были лидером, лидерство переходит другому участнику). С этого момента ваши сообщения больше не связаны с вашим ником: другие игроки видят их от «Удалённого игрока». Копии сообщений чата в модераторской группе Telegram не содержат ник или игровой ID. Текст на сервере удаляется по обычному сроку 6 месяцев, жалобы и наказания хранятся до окончания своих сроков, остальные записи удаляются по истечении их сроков.
+              <b>Ваш выбор.</b> В настройках чата можно выключить общий или клановый чат, заблокировать игроков и удалить свои сообщения. Удалённое сообщение сразу пропадает у других игроков, но остаётся в архиве сервера на срок выше. Когда вы выходите из клана, ваше членство и подпись удаляются; уже внесённый вклад остаётся в прогрессе клана. Удаление аккаунта (см. «Ваш аккаунт, сроки хранения и удаление») завершает все сессии чата, удаляет настройки чата (в том числе возрастную группу), отметки о прочитанном и ваш список блокировок (и убирает вас из чужих списков), выводит вас из клана вместе с подписью и заявками (если вы были лидером, лидерство переходит другому участнику). С этого момента ваши сообщения больше не связаны с вашим ником: другие игроки видят их от «Удалённого игрока». Копии сообщений чата в модераторской группе Telegram не содержат ник или игровой ID. Текст на сервере удаляется по обычному сроку 6 месяцев, жалобы и наказания хранятся до окончания своих сроков, остальные записи удаляются по истечении их сроков.
             </li>
             <li>
               <b>Где хранится.</b> Данные чата и кланов хранятся на нашем сервере в Российской Федерации (см. «Где обрабатываются данные»). Промежуточный сервер в Казахстане сообщений не хранит. Копии сообщений и жалоб также хранятся в нашей модераторской группе Telegram. Весь трафик чата шифруется при передаче.
@@ -426,7 +563,31 @@
               <b>Сколько храним.</b> Задания с полученной наградой и просроченные задания удаляются после 7 дней с получения награды или истечения срока, журнал выполнения заданий — через 90 дней, журнал входов — через 30 дней, коды связки аккаунтов — через 24 часа после истечения, записи о показах, нажатиях, открытиях магазина и первых входах — через 90 дней. Запись о том, какой текст приглашения вам назначен (чтобы текст не менялся каждый раз), хранится до удаления аккаунта ивента; у гостей она привязана к идентификатору установки и удаляется, когда назначению больше 90 дней и за последние 90 дней для этой установки не было событий приглашения. Аккаунт ивента, его монеты, покупки и связи с играми хранятся, пока существует аккаунт. С 21 декабря 2026 года в журнале доступа веб-сервера ивента (nginx) хранится только префикс IP-адреса: /24 для IPv4 и /48 для IPv6. Журнал ошибок nginx содержит полный IP-адрес до ротации через 14 дней. Журналы приложения ивента (Node.js) хранятся не более 30 дней. В предупреждениях, связанных с промоакциями и блокировками, IP-адреса маскируются.
             </li>
             <li>
-              <b>Удаление.</b> Аккаунт ивента отдельный от игрового: удаление игрового аккаунта в настройках его не удаляет. Чтобы удалить аккаунт ивента в игре, войдите в ивент, откройте его окно → <b>ПРАВИЛА</b> → <b>УДАЛИТЬ АККАУНТ ИВЕНТА</b> и подтвердите удаление. Также можно написать на <a href="mailto:fallonight.feedback@gmail.com"><span class="lime">fallonight.feedback@gmail.com</span></a> с адреса аккаунта Google или Apple, которым вы входили в ивент, или указать этот адрес в письме. Мы ответим в течение 30 дней. Удаляются адрес почты и идентификатор аккаунта Apple, связи с играми (идентификаторы установки и сохранения), задания и журнал их выполнения, журнал входов, коды и запросы связки аккаунтов, записи о приглашениях, привязанные к аккаунту ивента, и отметка о согласии. История монет и покупок в магазине ивента, а также записи о переходах между играми остаются под внутренним идентификатором аккаунта после удаления его адреса почты и связей с играми. Чтобы отозвать согласие, сохранённое на сервере, удалите аккаунт ивента. Весь трафик ивента шифруется при передаче (HTTPS).
+              <b>Удаление.</b> Аккаунт ивента отдельный от игрового: удаление игрового аккаунта его не удаляет. Чтобы удалить аккаунт ивента в игре, откройте <b>Настройки</b> → <b>Аккаунт ивента</b> → <b>Удалить</b> и подтвердите (с версии 1.23.13; в более старых версиях: войдите в ивент, откройте его окно → <b>ПРАВИЛА</b> → <b>УДАЛИТЬ АККАУНТ ИВЕНТА</b>). Без игры — на странице удаления аккаунта ивента:
+              <a href="https://casesim-universe.com/delete-account" target="_blank"><span class="dark_green">casesim-universe.com/delete-account</span></a>.
+              Также можно написать на <a href="mailto:fallonight.feedback@gmail.com"><span class="lime">fallonight.feedback@gmail.com</span></a> с адреса аккаунта Google или Apple, которым вы входили в ивент, или указать этот адрес в письме. Мы ответим в течение 30 дней. Удаляются адрес почты и идентификатор аккаунта Apple, связи с играми (идентификаторы установки и сохранения), задания и журнал их выполнения, журнал входов, коды и запросы связки аккаунтов, записи о приглашениях, привязанные к аккаунту ивента, и отметка о согласии. История монет и покупок в магазине ивента, а также записи о переходах между играми остаются под внутренним идентификатором аккаунта после удаления его адреса почты и связей с играми. Чтобы отозвать согласие, сохранённое на сервере, удалите аккаунт ивента. Весь трафик ивента шифруется при передаче (HTTPS).
+            </li>
+            </ul>
+          </div>
+          <div class="Deletion" style="background-color:rgba(0, 0, 0, 0.05);">
+            <p><b>ВАШ АККАУНТ, СРОКИ ХРАНЕНИЯ И УДАЛЕНИЕ</b></p>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              <b>Сколько храним игровые данные.</b> Игровой аккаунт, облачное сохранение, профиль, друзья и статистика хранятся, пока существует аккаунт. Данные чата, кланов и ивента — по срокам, указанным в их разделах выше.
+            </li>
+            <li>
+              <b>Удаление игрового аккаунта.</b> Игровой аккаунт можно удалить в Настройках игры; удаление выполняется сразу и необратимо. Если игра уже удалена с устройства, напишите нам — как, указано на странице удаления. Точный порядок действий, что удаляется и что остаётся:
+            </li>
+            </ul>
+            <a href="https://fallonightcorporation.ru/delete-account?lang=ru" target="_blank"
+              ><span class="dark_green">Удаление аккаунта</span><br
+            /></a>
+            <ul style="margin:0;padding:0;list-style:none;">
+            <li>
+              Удаляются профиль, привязка аккаунта Google или Apple и адрес почты, облачное сохранение, опубликованный инвентарь, друзья и чёрный список, просмотры профиля и лайки, история кейс-баттлов, ежедневная статистика и места в таблицах лидеров, список ваших устройств и установок и журнал событий аккаунта. <b>Что остаётся и зачем:</b> записи о блокировках за нарушение правил и связки заблокированного устройства с адресом почты и установкой игры (иначе удаление аккаунта стало бы способом обойти блокировку; хранятся без ограничения срока); если на момент удаления устройство аккаунта заблокировано — односторонние хеши идентификаторов устройств и установок аккаунта (хранятся, пока заблокировано хотя бы одно устройство аккаунта); записи, общие с аккаунтом другого игрока; односторонний хеш удалённого игрового ID с датой удаления — чтобы наши системы не восстановили аккаунт; промокоды, которые вы раздали другим игрокам, и записи об их активации. Эти записи используются только для безопасности и борьбы с мошенничеством, не для рекламы и аналитики.
+            </li>
+            <li>
+              <b>Данные аналитики и рекламы</b> у сторонних сервисов (AppMetrica, Firebase, Appodeal и его партнёры) хранятся и удаляются по их политикам (ссылки выше). Рекламный идентификатор можно сбросить в настройках устройства.
             </li>
             </ul>
           </div>
@@ -437,7 +598,7 @@
               Cookie — небольшие файлы, которые обычно служат анонимными уникальными идентификаторами. Сайты отправляют их в браузер, и они хранятся в памяти устройства.
             </li>
             <li>
-              Сервис сам не использует cookie. Но в приложении есть сторонние библиотеки, которые могут использовать cookie, чтобы собирать информацию и улучшать свои сервисы. Вы можете принимать или отклонять cookie и видеть, когда они отправляются на устройство. Если отклонить cookie, часть Сервиса может не работать.
+              Сервис сам не использует cookie. Но в приложении есть сторонние библиотеки, которые могут использовать cookie, чтобы собирать информацию и улучшать свои сервисы. На нашем сайте может работать веб-аналитика Яндекс Метрика, которая использует cookie. Вы можете принимать или отклонять cookie и видеть, когда они отправляются на устройство. Если отклонить cookie, часть Сервиса может не работать.
             </li>
             </ul>
           </div>
@@ -452,7 +613,7 @@
               помогать нам анализировать, как используется Сервис.<br />
             </li>
             <li>
-              У этих третьих лиц есть доступ к вашим персональным данным — только чтобы выполнять поручения от нашего имени. Раскрывать или использовать данные для других целей им запрещено.
+              У этих третьих лиц есть доступ к вашим персональным данным — только чтобы выполнять поручения от нашего имени. Раскрывать или использовать данные для других целей им запрещено. Рекламные сети и партнёрская игра общего ивента обрабатывают полученные данные также по своим политикам — см. разделы «Реклама» и «Общий ивент с другими играми».
             </li>
             </ul>
           </div>
@@ -460,7 +621,7 @@
             <p><b>БЕЗОПАСНОСТЬ</b></p>
             <ul style="margin:0;padding:0;list-style:none;">
             <li>
-              Мы защищаем ваши данные коммерчески разумными способами. Но ни один способ передачи через интернет или хранения не надёжен на 100 %, поэтому абсолютную безопасность мы гарантировать не можем.
+              Мы защищаем ваши данные коммерчески разумными способами. Данные между приложением и нашими серверами шифруются при передаче (HTTPS). Но ни один способ передачи через интернет или хранения не надёжен на 100 %, поэтому абсолютную безопасность мы гарантировать не можем.
             </li>
             </ul>
           </div>
@@ -485,7 +646,7 @@
               <b>Проверка возраста для чата.</b> Перед первым входом в чат игра спрашивает год рождения и не подсказывает, какой ответ открывает чат. На наш сервер уходит только результат — «14 лет или старше» или «младше 14»; сам год не передаётся и не хранится. Если ответ «младше 14», чат и другие функции переписки между игроками на этом устройстве закрыты до 1 января следующего года; остальная игра доступна. Если мы узнаем, что чатом пользовался игрок младше 14 лет, мы закрываем ему доступ.
             </li>
             <li>
-              <b>Реклама.</b> Если на экране возраста указан ответ «младше 14», со следующего запуска игры мы сообщаем рекламному партнёру (Appodeal), что приложение на этом устройстве используется ребёнком (детский режим рекламы). Эта настройка действует, пока на экране возраста не будет дан ответ «14 лет или старше».
+              <b>Реклама.</b> Если на экране возраста указан ответ «младше 14», со следующего запуска игры мы сообщаем рекламному партнёру (Appodeal), что приложение на этом устройстве используется ребёнком (детский режим рекламы). Эта настройка действует, пока на экране возраста не будет дан ответ «14 лет или старше». Аналитику и отчёты о сбоях (AppMetrica, Firebase) эта настройка не выключает.
             </li>
             </ul>
           </div>
@@ -507,7 +668,7 @@
           </div>
           </div>
     </div>
-    
+
     <script>
         let background = document.getElementById('background');
         let sun = document.getElementById('sun');
